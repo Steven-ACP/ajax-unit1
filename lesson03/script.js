@@ -24,3 +24,12 @@ dogRequest.onreadystatechange = function () {
 };
 
 dogRequest.send();
+
+/*
+1. let xhr = new XMLHttpRequest();
+2. something else i didnt write down
+3. 404 means error
+4. readyState is a method 
+
+
+*/
