@@ -1,0 +1,13 @@
+[
+  {
+    "teamName": "The Goon Squad",
+    "sport": "E-Sports",
+    "coach": { "name": "Jon S", "yearsCoaching": 67 },
+    "players": [
+      { "name": "Joseph T", "number": 22, "position": "Scout" },
+      { "name": "Naquan P", "number": 22, "position": "Pro Player" },
+      { "name": "Jose A", "number": 22, "position": "Head" },
+      { "name": "Triple T", "number": 99, "position": "Wellness Support" }
+    ]
+  }
+]
