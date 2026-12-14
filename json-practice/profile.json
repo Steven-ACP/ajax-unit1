@@ -1,0 +1,9 @@
+[
+  {
+    "name": "Steve",
+    "grade": "Senior",
+    "isSenior": true,
+    "favoriteFoods": "Tacos, Pizza, Chick-Fil-A sauce",
+    "nickname": "Naquan"
+  }
+]
