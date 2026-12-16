@@ -1,10 +1,8 @@
-[
-  {
-    "date": "Monday",
-    "items": [
-      { "items": "Pizza", "price": 3.5, "vegetarian": true },
-      { "items": "Chicken Sandwich", "price": 4.25, "vegetarian": false },
-      { "items": "Salad", "price": 3.0, "vegetarian": true }
-    ]
-  }
-]
+{
+  "date": "Monday",
+  "items": [
+    { "item": "Pizza", "price": 3.5, "vegetarian": true },
+    { "item": "Chicken Sandwich", "price": 4.25, "vegetarian": false },
+    { "item": "Salad", "price": 3.0, "vegetarian": true }
+  ]
+}
